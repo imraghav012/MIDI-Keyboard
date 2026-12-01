@@ -10,3 +10,5 @@ This repository contains all of the files for the build, including PCB files, Fi
 <img width="705" height="538" alt="Screenshot 2026-10-25 at 10 44 11 PM" src="https://github.com/user-attachments/assets/79cdaa19-e5cd-4b52-9cf4-634ddb01a900" />
 <img width="785" height="589" alt="Screenshot 2026-10-25 at 10 44 23 PM" src="https://github.com/user-attachments/assets/b3289f81-286a-4ac1-99ca-a597aea037d3" />
 <img width="757" height="565" alt="Screenshot 2026-10-25 at 10 44 35 PM" src="https://github.com/user-attachments/assets/ab1ddd00-aab0-41dc-901a-98bfb385f179" />
+
+Firmware help from Claude: https://claude.ai/onboarding
