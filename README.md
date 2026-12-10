@@ -1,6 +1,22 @@
 # MIDI Keyboard
-GitHub repo for Half-Life Week 3 starter project. Building a MIDI keyboard.
+This is a GitHub repo for the Half-Life Music Week (Week 3) starter project, where I designed a MIDI keyboard.
+
 This repository contains all of the files for the build, including PCB files, Firmware files, BOM.csv, and a journal of my work.
+
+This project is a MIDI Keyboard that features:
+ - Capacitive keys
+ - 3 LEDs
+ - 2 potentiometers
+   - one for volume, one for LED brightness
+ - A Kailh Choc Low-Profile Switch
+   - cycles through LED combinations (short press) and octaves (long press)
+ - An XIAO ESP32-S3 to control it all
+
+I designed it using KiCad and coded it in Arduino IDE.
+
+
+
+
 
 <img width="1372" height="1112" alt="Untitled-2026-10-14-2204" src="https://github.com/user-attachments/assets/57ab68e0-f354-4390-b2be-b76ee44229eb" />
 <img width="575" height="442" alt="Screenshot 2026-10-25 at 9 51 22 PM" src="https://github.com/user-attachments/assets/1ab2e20e-bf00-40e2-ad8a-045dd90a8753" />
